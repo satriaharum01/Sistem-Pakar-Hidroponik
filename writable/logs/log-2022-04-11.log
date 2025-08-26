@@ -1,0 +1,125 @@
+CRITICAL - 2022-04-11 10:19:45 --> Call to undefined function set_value()
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\View\View.php(210): include()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Common.php(1089): CodeIgniter\View\View->render('Data/pangkalan....', Array, true)
+#3 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(23): view('Data/pangkalan....', Array)
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->index()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#6 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#9 {main}
+ERROR - 2022-04-11 11:00:02 --> Unknown column 'email' in 'where clause'
+CRITICAL - 2022-04-11 11:00:02 --> Unknown column 'email' in 'where clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT 1\nFROM `...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT 1\nFROM `...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT 1\nFROM `...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT 1\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Validation\Rules.php(142): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Validation\Validation.php(292): CodeIgniter\Validation\Rules->is_unique('sudirman@gmail....', 'email', Array, NULL)
+#6 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Validation\Validation.php(157): CodeIgniter\Validation\Validation->processRules('email', 'email', 'sudirman@gmail....', Array, Array)
+#7 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Controller.php(160): CodeIgniter\Validation\Validation->run()
+#8 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(62): CodeIgniter\Controller->validate(Array)
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->update('4')
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#11 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#13 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#14 {main}
+ERROR - 2022-04-11 11:00:35 --> Unknown column 'users.id' in 'where clause'
+CRITICAL - 2022-04-11 11:00:35 --> Unknown column 'users.id' in 'where clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `users` ...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `users` ...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `users` ...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1913): CodeIgniter\Database\BaseConnection->query('UPDATE `users` ...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Model.php(298): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\BaseModel.php(865): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Model.php(651): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(69): CodeIgniter\Model->update('4', Array)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->update('4')
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+ERROR - 2022-04-11 11:02:19 --> Unknown column 'users.id' in 'where clause'
+CRITICAL - 2022-04-11 11:02:19 --> Unknown column 'users.id' in 'where clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `users` ...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `users` ...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `users` ...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1913): CodeIgniter\Database\BaseConnection->query('UPDATE `users` ...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Model.php(298): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\BaseModel.php(865): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Model.php(651): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(69): CodeIgniter\Model->update('4', Array)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->update('4')
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+ERROR - 2022-04-11 11:04:25 --> Unknown column 'users.id' in 'where clause'
+CRITICAL - 2022-04-11 11:04:25 --> Unknown column 'users.id' in 'where clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE `users` ...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `users` ...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `users` ...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1913): CodeIgniter\Database\BaseConnection->query('UPDATE `users` ...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Model.php(298): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\BaseModel.php(865): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Model.php(651): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(69): CodeIgniter\Model->update('4', Array)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->update('4')
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2022-04-11 12:52:18 --> Too few arguments to function App\Controllers\Transaksi::json2(), 0 passed in C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php on line 832 and exactly 1 expected
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json2()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}
+CRITICAL - 2022-04-11 12:55:20 --> Too few arguments to function App\Controllers\Transaksi::json4(), 0 passed in C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php on line 832 and exactly 1 expected
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json4()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}
+CRITICAL - 2022-04-11 12:57:07 --> Too few arguments to function App\Controllers\Transaksi::json4(), 0 passed in C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php on line 832 and exactly 1 expected
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json4()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}
+CRITICAL - 2022-04-11 12:57:08 --> Too few arguments to function App\Controllers\Transaksi::json4(), 0 passed in C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php on line 832 and exactly 1 expected
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json4()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}
+CRITICAL - 2022-04-11 12:57:08 --> Too few arguments to function App\Controllers\Transaksi::json4(), 0 passed in C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php on line 832 and exactly 1 expected
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json4()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}
+CRITICAL - 2022-04-11 12:57:08 --> Too few arguments to function App\Controllers\Transaksi::json4(), 0 passed in C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php on line 832 and exactly 1 expected
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json4()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}
+CRITICAL - 2022-04-11 12:59:57 --> Too few arguments to function App\Controllers\Transaksi::json2(), 0 passed in C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php on line 832 and exactly 1 expected
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json2()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}

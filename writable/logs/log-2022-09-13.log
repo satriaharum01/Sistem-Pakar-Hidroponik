@@ -1,0 +1,9 @@
+CRITICAL - 2022-09-13 08:54:06 --> Undefined variable $date
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(959): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 959)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(185): App\Controllers\Gejala->to_hasil(0.97, Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->get_progress('2', '3', '7', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}

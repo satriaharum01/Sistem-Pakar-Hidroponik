@@ -1,0 +1,428 @@
+CRITICAL - 2022-08-27 18:44:19 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(238): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 238)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '7', '18')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:38:24 --> Undefined variable $val4
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(216): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 216)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 19:44:16 --> Array to string conversion
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 312)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\Query.php(312): implode(',', Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\Query.php(293): CodeIgniter\Database\Query->matchNamedBinds('SELECT *\nFROM `...', Array)
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\Query.php(150): CodeIgniter\Database\Query->compileBinds()
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\Query->getQuery()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Model.php(145): CodeIgniter\Database\BaseBuilder->get()
+#7 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\BaseModel.php(523): CodeIgniter\Model->doFind(false, NULL)
+#8 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(243): CodeIgniter\BaseModel->find()
+#9 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#10 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#11 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#12 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#15 {main}
+CRITICAL - 2022-08-27 19:44:55 --> Array to string conversion
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 312)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\Query.php(312): implode(',', Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\Query.php(293): CodeIgniter\Database\Query->matchNamedBinds('SELECT *\nFROM `...', Array)
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\Query.php(150): CodeIgniter\Database\Query->compileBinds()
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\Query->getQuery()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Model.php(145): CodeIgniter\Database\BaseBuilder->get()
+#7 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\BaseModel.php(523): CodeIgniter\Model->doFind(false, NULL)
+#8 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(243): CodeIgniter\BaseModel->find()
+#9 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#10 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#11 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#12 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#15 {main}
+ERROR - 2022-08-27 19:46:53 --> Unknown column 'gejala' in 'where clause'
+CRITICAL - 2022-08-27 19:46:53 --> Unknown column 'gejala' in 'where clause'
+#0 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Model.php(145): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\BaseModel.php(523): CodeIgniter\Model->doFind(false, NULL)
+#6 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(245): CodeIgniter\BaseModel->find()
+#7 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#8 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#9 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#10 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2022-08-27 19:49:05 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:49:41 --> whereIn() expects $values to be of type array or closure
+#0 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(731): CodeIgniter\Database\BaseBuilder->_whereIn('id', '8', false, 'AND ', NULL)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Model.php(728): CodeIgniter\Database\BaseBuilder->whereIn('id', '8')
+#2 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(245): CodeIgniter\Model->__call('whereIn', Array)
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->to_progress('8')
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#8 {main}
+CRITICAL - 2022-08-27 19:51:00 --> foreach() argument must be of type array|object, string given
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(246): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 246)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->to_progress('8')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 19:51:33 --> foreach() argument must be of type array|object, string given
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(247): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 247)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->to_progress('8')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 19:52:00 --> foreach() argument must be of type array|object, string given
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(247): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 247)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->to_progress('8')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 19:52:01 --> foreach() argument must be of type array|object, string given
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(247): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 247)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->to_progress('8')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 19:52:02 --> foreach() argument must be of type array|object, string given
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(247): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 247)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->to_progress('8')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 19:52:12 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:52:18 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:52:19 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:52:20 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:53:59 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:54:23 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:54:23 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:54:24 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:54:25 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:54:26 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:54:26 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:54:51 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:54:52 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:54:57 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:56:10 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(247): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 247)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:56:11 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(247): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 247)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:56:12 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(247): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 247)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 19:58:02 --> Cannot use [] for reading
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 20:02:49 --> Undefined variable $data
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(247): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 247)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 20:03:03 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 20:03:04 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(249): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 249)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(236): App\Controllers\Gejala->to_progress(Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-08-27 20:08:39 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(240): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 240)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 20:08:51 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(241): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 241)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 20:08:52 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(241): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 241)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 20:10:57 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(243): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 243)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 20:11:10 --> Array to string conversion
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(243): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 243)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->hasil('2', '3', '7')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-08-27 20:40:43 --> Call to undefined function isEmpty()
+#0 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(210): include()
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(226): CodeIgniter\View\View->render('theme/public', Array, true)
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Common.php(1089): CodeIgniter\View\View->render('public/index', Array, true)
+#4 C:\xampp\htdocs\hidroponik\app\Controllers\Home.php(10): view('public/index', Array)
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#10 {main}
+CRITICAL - 2022-08-27 20:41:55 --> Undefined variable $session
+#0 C:\xampp\htdocs\hidroponik\app\Views\theme\public.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 66)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(226): CodeIgniter\View\View->render('theme/public', Array, true)
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Common.php(1089): CodeIgniter\View\View->render('public/index', Array, true)
+#5 C:\xampp\htdocs\hidroponik\app\Controllers\Home.php(10): view('public/index', Array)
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2022-08-27 20:42:07 --> Undefined variable $session
+#0 C:\xampp\htdocs\hidroponik\app\Views\theme\public.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 66)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(226): CodeIgniter\View\View->render('theme/public', Array, true)
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Common.php(1089): CodeIgniter\View\View->render('public/index', Array, true)
+#5 C:\xampp\htdocs\hidroponik\app\Controllers\Home.php(10): view('public/index', Array)
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2022-08-27 20:42:22 --> Call to undefined function null()
+#0 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(210): include()
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(226): CodeIgniter\View\View->render('theme/public', Array, true)
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Common.php(1089): CodeIgniter\View\View->render('public/index', Array, true)
+#4 C:\xampp\htdocs\hidroponik\app\Controllers\Home.php(10): view('public/index', Array)
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#10 {main}
+CRITICAL - 2022-08-27 20:42:57 --> Call to undefined function null()
+#0 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(210): include()
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(226): CodeIgniter\View\View->render('theme/public', Array, true)
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Common.php(1089): CodeIgniter\View\View->render('public/index', Array, true)
+#4 C:\xampp\htdocs\hidroponik\app\Controllers\Home.php(11): view('public/index', Array)
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#10 {main}
+CRITICAL - 2022-08-27 20:43:46 --> Call to undefined function isEmpty()
+#0 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(210): include()
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\View\View.php(226): CodeIgniter\View\View->render('theme/public', Array, true)
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Common.php(1089): CodeIgniter\View\View->render('public/index', Array, true)
+#4 C:\xampp\htdocs\hidroponik\app\Controllers\Home.php(11): view('public/index', Array)
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#10 {main}

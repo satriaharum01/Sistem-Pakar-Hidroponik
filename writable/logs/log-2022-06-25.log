@@ -1,0 +1,201 @@
+CRITICAL - 2022-06-25 00:10:59 --> Array to string conversion
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Pelanggan.php(99): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 99)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pelanggan->update('7')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+ERROR - 2022-06-25 00:17:24 --> Unknown column 'jadwal.opsi' in 'where clause'
+CRITICAL - 2022-06-25 00:17:24 --> Unknown column 'jadwal.opsi' in 'where clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(40): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Dashboard.php(103): Irsyadulibad\DataTables\TableProcessor->make(true)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Dashboard->get_supir('1')
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+ERROR - 2022-06-25 00:53:07 --> Unknown column 'jadwal.opsi' in 'field list'
+CRITICAL - 2022-06-25 00:53:07 --> Unknown column 'jadwal.opsi' in 'field list'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT `jadwal`...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `jadwal`...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `jadwal`...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT `jadwal`...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(107): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(28): Irsyadulibad\DataTables\TableProcessor->results()
+#6 C:\xampp\htdocs\ptboyci4\app\Controllers\Dashboard.php(102): Irsyadulibad\DataTables\TableProcessor->make(true)
+#7 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Dashboard->get_supir()
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+ERROR - 2022-06-25 00:54:43 --> Unknown column 'supir' in 'where clause'
+CRITICAL - 2022-06-25 00:54:43 --> Unknown column 'supir' in 'where clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(40): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Dashboard.php(105): Irsyadulibad\DataTables\TableProcessor->make(true)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Dashboard->get_supir('1')
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2022-06-25 01:00:34 --> Undefined variable $date
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Dashboard.php(122): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 122)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Dashboard->tester()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-06-25 01:05:56 --> Undefined array key "out"
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Dashboard.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 34)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Dashboard->index()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-06-25 01:08:41 --> Undefined variable $i
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Dashboard.php(126): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 126)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Dashboard->tester()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+ERROR - 2022-06-25 01:27:44 --> Table 'jadwal.detail' doesn't exist
+CRITICAL - 2022-06-25 01:27:44 --> Table 'jadwal.detail' doesn't exist
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SHOW COLUMNS FR...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SHOW COLUMNS FR...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SHOW COLUMNS FR...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(1398): CodeIgniter\Database\BaseConnection->query('SHOW COLUMNS FR...')
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(99): CodeIgniter\Database\BaseConnection->getFieldNames('jadwal.detail')
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(26): Irsyadulibad\DataTables\TableProcessor->setListFields()
+#6 C:\xampp\htdocs\ptboyci4\app\Controllers\Dashboard.php(159): Irsyadulibad\DataTables\TableProcessor->make(true)
+#7 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Dashboard->get_diantar()
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2022-06-25 01:55:42 --> There is no data to update.
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\BaseModel.php(846): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Model.php(651): CodeIgniter\BaseModel->update(Array, Array)
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->update('28', Array)
+#3 C:\xampp\htdocs\ptboyci4\app\Controllers\Jadwal.php(243): CodeIgniter\BaseModel->save(Array)
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Jadwal->approve('28')
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jadwal))
+#6 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#9 {main}
+CRITICAL - 2022-06-25 01:57:30 --> There is no data to update.
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\BaseModel.php(846): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Model.php(651): CodeIgniter\BaseModel->update(Array, Array)
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->update('28', Array)
+#3 C:\xampp\htdocs\ptboyci4\app\Controllers\Jadwal.php(243): CodeIgniter\BaseModel->save(Array)
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Jadwal->approve('28')
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jadwal))
+#6 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#9 {main}
+CRITICAL - 2022-06-25 02:31:40 --> Undefined variable $tanggal
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(198): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 198)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->getjson_admin('17')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-06-25 03:04:51 --> Undefined array key 6
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(388): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 388)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->print('2022-06')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-06-25 03:10:08 --> Undefined variable $newtahun
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(387): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 387)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->print('2022-06')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+ERROR - 2022-06-25 03:13:35 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '-1' at line 11
+CRITICAL - 2022-06-25 03:13:35 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '-1' at line 11
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT `id`, `t...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `t...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `t...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `t...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(107): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(28): Irsyadulibad\DataTables\TableProcessor->results()
+#6 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(109): Irsyadulibad\DataTables\TableProcessor->make(true)
+#7 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json2('2016-0-16')
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+ERROR - 2022-06-25 03:13:44 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '-1' at line 12
+CRITICAL - 2022-06-25 03:13:44 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '-1' at line 12
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT `id`, `t...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `t...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `t...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `t...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(107): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(28): Irsyadulibad\DataTables\TableProcessor->results()
+#6 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(109): Irsyadulibad\DataTables\TableProcessor->make(true)
+#7 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json2('2016-0-16')
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+ERROR - 2022-06-25 03:13:51 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '-1' at line 12
+CRITICAL - 2022-06-25 03:13:51 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '-1' at line 12
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT `id`, `t...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id`, `t...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id`, `t...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT `id`, `t...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(107): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(28): Irsyadulibad\DataTables\TableProcessor->results()
+#6 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(109): Irsyadulibad\DataTables\TableProcessor->make(true)
+#7 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json2('2016-0-16')
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2022-06-25 03:14:52 --> Array to string conversion
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(387): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 387)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->print('2022-06')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-06-25 03:15:06 --> Array to string conversion
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(387): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 387)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->print('2022-06')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}

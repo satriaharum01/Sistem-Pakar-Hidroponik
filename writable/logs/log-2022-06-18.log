@@ -1,0 +1,101 @@
+ERROR - 2022-06-18 17:50:58 --> Unknown column 'id' in 'order clause'
+CRITICAL - 2022-06-18 17:50:58 --> Unknown column 'id' in 'order clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Model.php(145): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\BaseModel.php(523): CodeIgniter\Model->doFind(false, NULL)
+#6 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(26): CodeIgniter\BaseModel->find()
+#7 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->index()
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2022-06-18 18:10:29 --> Class "App\Controllers\JadwalModel" not found
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(809): App\Controllers\Pangkalan->__construct()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}
+CRITICAL - 2022-06-18 18:43:33 --> Array to string conversion
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(142): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 142)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->tester()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-06-18 18:44:07 --> Array to string conversion
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(142): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 142)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->tester()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-06-18 18:45:07 --> Array to string conversion
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(142): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 142)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->tester()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-06-18 18:45:17 --> Array to string conversion
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(142): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 142)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->tester()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-06-18 18:45:23 --> Array to string conversion
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(142): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\xampp\\htdocs...', 142)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->tester()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+ERROR - 2022-06-18 18:48:13 --> Unknown column 'SELECT' in 'field list'
+CRITICAL - 2022-06-18 18:48:13 --> Unknown column 'SELECT' in 'field list'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT `SELECT`...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `SELECT`...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `SELECT`...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT `SELECT`...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Model.php(145): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\BaseModel.php(523): CodeIgniter\Model->doFind(false, NULL)
+#6 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(141): CodeIgniter\BaseModel->find()
+#7 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->tester()
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2022-06-18 18:50:34 --> Undefined array key "id"
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(143): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 143)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->tester()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-06-18 18:50:54 --> Attempt to read property "id" on array
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(143): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read...', 'C:\\xampp\\htdocs...', 143)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->tester()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-06-18 18:51:11 --> Undefined array key 0
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(143): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 143)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->tester()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}

@@ -1,0 +1,161 @@
+ERROR - 2022-04-06 11:57:50 --> Unknown column 'user_id' in 'from clause'
+CRITICAL - 2022-04-06 11:57:50 --> Unknown column 'user_id' in 'from clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(40): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(63): Irsyadulibad\DataTables\TableProcessor->make(true)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json2('2020-09')
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+ERROR - 2022-04-06 11:58:45 --> Unknown column 'user_id' in 'from clause'
+CRITICAL - 2022-04-06 11:58:45 --> Unknown column 'user_id' in 'from clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(40): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(63): Irsyadulibad\DataTables\TableProcessor->make(true)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json2('2020-09')
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+ERROR - 2022-04-06 11:59:01 --> Unknown column 'user_id' in 'from clause'
+CRITICAL - 2022-04-06 11:59:01 --> Unknown column 'user_id' in 'from clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(40): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(63): Irsyadulibad\DataTables\TableProcessor->make(true)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json2('2020-09')
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+ERROR - 2022-04-06 11:59:21 --> Unknown column 'user_id' in 'from clause'
+CRITICAL - 2022-04-06 11:59:21 --> Unknown column 'user_id' in 'from clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(40): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(63): Irsyadulibad\DataTables\TableProcessor->make(true)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json2('2020-09')
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+ERROR - 2022-04-06 11:59:49 --> Unknown column 'id_pangkalan' in 'from clause'
+CRITICAL - 2022-04-06 11:59:49 --> Unknown column 'id_pangkalan' in 'from clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(40): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(63): Irsyadulibad\DataTables\TableProcessor->make(true)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json2('2020-09')
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+ERROR - 2022-04-06 11:59:54 --> Unknown column 'id_pangkalan' in 'from clause'
+CRITICAL - 2022-04-06 11:59:54 --> Unknown column 'id_pangkalan' in 'from clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(40): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Transaksi.php(63): Irsyadulibad\DataTables\TableProcessor->make(true)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Transaksi->json2('2020-09')
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2022-04-06 12:42:12 --> Undefined variable $session
+#0 C:\xampp\htdocs\ptboyci4\app\Views\theme\header.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 71)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\View\View.php(226): CodeIgniter\View\View->render('theme/header', Array, true)
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Common.php(1089): CodeIgniter\View\View->render('Data/pegawai.ph...', Array, true)
+#5 C:\xampp\htdocs\ptboyci4\app\Controllers\Pegawai.php(13): view('Data/pegawai.ph...', Array)
+#6 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pegawai->index()
+#7 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pegawai))
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2022-04-06 12:42:46 --> Undefined variable $session
+#0 C:\xampp\htdocs\ptboyci4\app\Views\theme\header.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 71)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\View\View.php(210): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\View\View.php(226): CodeIgniter\View\View->render('theme/header', Array, true)
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Common.php(1089): CodeIgniter\View\View->render('Data/pegawai.ph...', Array, true)
+#5 C:\xampp\htdocs\ptboyci4\app\Controllers\Pegawai.php(13): view('Data/pegawai.ph...', Array)
+#6 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pegawai->index()
+#7 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pegawai))
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#11 {main}
+CRITICAL - 2022-04-06 12:46:47 --> Too few arguments to function App\Controllers\Pegawai::json(), 0 passed in C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php on line 832 and exactly 1 expected
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pegawai->json()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pegawai))
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}
+CRITICAL - 2022-04-06 12:46:55 --> Too few arguments to function App\Controllers\Pegawai::json(), 0 passed in C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php on line 832 and exactly 1 expected
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pegawai->json()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pegawai))
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}
+CRITICAL - 2022-04-06 12:48:04 --> Class "App\Controllers\DataTables" not found
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pegawai->json()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pegawai))
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}
+CRITICAL - 2022-04-06 12:48:05 --> Class "App\Controllers\DataTables" not found
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pegawai->json()
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pegawai))
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}
+CRITICAL - 2022-04-06 12:48:49 --> Cannot declare class App\Controllers\Pegawai because the name is already in use
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2022-04-06 13:26:47 --> Irsyadulibad\DataTables\DataTableMethods::where(): Argument #1 ($data) must be of type array, string given, called in C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php on line 28
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Pangkalan.php(28): Irsyadulibad\DataTables\DataTableMethods->where('level', '=', 'Pangkalan')
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Pangkalan->json()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pangkalan))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}

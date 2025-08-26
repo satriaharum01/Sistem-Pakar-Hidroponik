@@ -1,0 +1,88 @@
+ERROR - 2022-06-17 18:18:59 --> Not unique table/alias: 'jadwal'
+CRITICAL - 2022-06-17 18:18:59 --> Not unique table/alias: 'jadwal'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(40): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Jadwal.php(45): Irsyadulibad\DataTables\TableProcessor->make(true)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Jadwal->json()
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jadwal))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2022-06-17 18:32:32 --> Undefined variable $date
+#0 C:\xampp\htdocs\ptboyci4\app\Controllers\Jadwal.php(108): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 108)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Jadwal->json_history()
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jadwal))
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+ERROR - 2022-06-17 18:40:43 --> Unknown column 'pegawai.nama' in 'field list'
+CRITICAL - 2022-06-17 18:40:43 --> Unknown column 'pegawai.nama' in 'field list'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT `jadwal`...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `jadwal`...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `jadwal`...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query('SELECT `jadwal`...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(107): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(28): Irsyadulibad\DataTables\TableProcessor->results()
+#6 C:\xampp\htdocs\ptboyci4\app\Controllers\Jadwal.php(116): Irsyadulibad\DataTables\TableProcessor->make(true)
+#7 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Jadwal->json_history()
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jadwal))
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+ERROR - 2022-06-17 18:49:36 --> Unknown column 'jadwal.id_supir' in 'on clause'
+CRITICAL - 2022-06-17 18:49:36 --> Unknown column 'jadwal.id_supir' in 'on clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(40): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Jadwal.php(120): Irsyadulibad\DataTables\TableProcessor->make(true)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Jadwal->json_pangkalan()
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jadwal))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+ERROR - 2022-06-17 18:52:35 --> Unknown column 'jadwal.id_supir' in 'on clause'
+CRITICAL - 2022-06-17 18:52:35 --> Unknown column 'jadwal.id_supir' in 'on clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(40): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#7 C:\xampp\htdocs\ptboyci4\app\Controllers\Jadwal.php(121): Irsyadulibad\DataTables\TableProcessor->make(true)
+#8 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Jadwal->json_pangkalan()
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jadwal))
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+ERROR - 2022-06-17 18:54:30 --> Unknown column 'jadwal.stok' in 'where clause'
+CRITICAL - 2022-06-17 18:54:30 --> Unknown column 'jadwal.stok' in 'where clause'
+#0 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1539): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(35): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\DataTableMethods.php(118): Irsyadulibad\DataTables\TableProcessor->count()
+#6 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(42): Irsyadulibad\DataTables\DataTableMethods->filterRecords()
+#7 C:\xampp\htdocs\ptboyci4\app\Libraries\codeigniter4-datatables\src\TableProcessor.php(27): Irsyadulibad\DataTables\TableProcessor->doQuery()
+#8 C:\xampp\htdocs\ptboyci4\app\Controllers\Jadwal.php(121): Irsyadulibad\DataTables\TableProcessor->make(true)
+#9 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Jadwal->json_pangkalan()
+#10 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jadwal))
+#11 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\ptboyci4\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#13 C:\xampp\htdocs\ptboyci4\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#14 {main}

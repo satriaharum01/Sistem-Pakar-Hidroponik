@@ -1,0 +1,190 @@
+CRITICAL - 2022-09-08 18:57:08 --> foreach() argument must be of type array|object, string given
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(373): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 373)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(209): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 18:58:47 --> foreach() argument must be of type array|object, string given
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(373): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 373)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(209): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 18:59:40 --> Undefined variable $e
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(369): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 369)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(207): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 18:59:53 --> foreach() argument must be of type array|object, int given
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(373): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 373)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(207): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:01:34 --> foreach() argument must be of type array|object, int given
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(373): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 373)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(207): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:03:23 --> foreach() argument must be of type array|object, int given
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(373): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 373)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(207): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:26:50 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(392): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 392)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:27:20 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(392): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 392)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:28:11 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(457): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 457)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:28:31 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(457): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 457)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:28:32 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(457): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 457)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:28:33 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(457): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 457)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:28:34 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(457): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 457)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:28:46 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(457): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 457)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:28:47 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(457): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 457)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:31:06 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(457): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 457)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:31:50 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(457): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 457)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:32:47 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(457): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 457)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:32:48 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(457): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 457)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 19:33:04 --> 'goto' to undefined label 'skip'
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2022-09-08 19:34:00 --> Undefined array key "length"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(469): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 469)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(208): App\Controllers\Gejala->hitung2(Array, Array)
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('2', '3', '8', '17')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-08 21:34:22 --> Too few arguments to function App\Controllers\Gejala::DS(), 5 passed in C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php on line 832 and exactly 7 expected
+#0 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->DS('1', '2', '3', '4', '5')
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#5 {main}

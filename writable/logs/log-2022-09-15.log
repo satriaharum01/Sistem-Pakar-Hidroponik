@@ -1,0 +1,109 @@
+CRITICAL - 2022-09-15 18:51:27 --> foreach() argument must be of type array|object, string given
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(172): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argum...', 'C:\\xampp\\htdocs...', 172)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->get_diagnosis_lv3('3', '9', '4')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-09-15 18:51:57 --> Undefined array key "penyakit"
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(174): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\xampp\\htdocs...', 174)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->get_diagnosis_lv3('3', '9', '4')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-09-15 19:46:45 --> Undefined variable $val
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(1208): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 1208)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->cari_penyakit('3')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-09-15 19:46:58 --> Undefined variable $newdata2
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(1241): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 1241)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->cari_penyakit('3')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-09-15 19:55:01 --> Label 'a' already defined
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2022-09-15 19:55:08 --> 'goto' into loop or switch statement is disallowed
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2022-09-15 19:55:16 --> Label 'a' already defined
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2022-09-15 19:55:32 --> Undefined variable $penyakit0
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(1222): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 1222)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->cari_penyakit('3')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-09-15 19:55:45 --> Undefined variable $val
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(1226): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 1226)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->cari_penyakit('3')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-09-15 19:55:59 --> Undefined variable $newdata2
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(1267): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 1267)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->cari_penyakit('3')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-09-15 20:02:30 --> Undefined variable $val
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(1255): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 1255)
+#1 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->cari_penyakit('3', '9')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#6 {main}
+CRITICAL - 2022-09-15 20:19:04 --> Trying to access array offset on value of type null
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(402): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to acces...', 'C:\\xampp\\htdocs...', 402)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(349): App\Controllers\Gejala->DS('1', '4', '20', '0', '0', '0', '0')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->get_progress('1', '4', '20', '0', '0', '0', '0')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-15 20:20:11 --> Undefined variable $data4
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(436): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 436)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(349): App\Controllers\Gejala->DS('1', '4', '20', '0', '0', '0', '0')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->get_progress('1', '4', '20', '0', '0', '0', '0')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-15 20:20:24 --> Undefined variable $data4
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(436): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 436)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(349): App\Controllers\Gejala->DS('1', '4', '20', '0', '0', '0', '0')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->get_progress('1', '4', '20', '0', '0', '0', '0')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
+CRITICAL - 2022-09-15 20:20:30 --> Undefined variable $data4
+#0 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(436): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 436)
+#1 C:\xampp\htdocs\hidroponik\app\Controllers\Gejala.php(349): App\Controllers\Gejala->DS('1', '4', '20', '0', '0', '0', '0')
+#2 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(832): App\Controllers\Gejala->get_progress('1', '4', '20', '0', '0', '0', '0')
+#3 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gejala))
+#4 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\xampp\htdocs\hidroponik\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\xampp\htdocs\hidroponik\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(43): require_once('C:\\xampp\\htdocs...')
+#7 {main}
